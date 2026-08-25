@@ -754,3 +754,38 @@ p {
     padding: 10px 4px;
   }
 }
+.mapa-zonas {
+  margin-top: 42px;
+  padding: 8px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 30px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.mapa-zonas iframe {
+  display: block;
+  width: 100%;
+  height: 520px;
+  border: 0;
+  border-radius: 22px;
+}
+
+@media (max-width: 900px) {
+  .mapa-zonas iframe {
+    height: 450px;
+  }
+}
+
+@media (max-width: 560px) {
+  .mapa-zonas {
+    padding: 5px;
+    border-radius: 22px;
+  }
+
+  .mapa-zonas iframe {
+    height: 400px;
+    border-radius: 17px;
+  }
+}
